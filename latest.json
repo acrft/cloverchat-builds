@@ -1,0 +1,10 @@
+{
+  "tag_name": "v335",
+  "name": "CloverChat 6.15 (335)",
+  "version": 335,
+  "versionName": "6.15",
+  "apk": "https://github.com/acrft/cloverchat-android/releases/download/v335/CloverChat-v335.apk",
+  "size": 3632905,
+  "md5": "a422db9d943df7bbb3d3a2a042c916e6",
+  "body": "6.15 (335): اسم جهة الاتصال بين قوسين بقى في قائمة جهات الاتصال بس، واتشال من قائمة المحادثات ومن هيدر الشات. وزرار التثبيت بقى ينزّل من مكان صح ويقولك لو محتاج تسمح بالتثبيت."
+}
