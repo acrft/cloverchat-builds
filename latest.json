@@ -1,10 +1,10 @@
 {
-  "tag_name": "v371",
-  "name": "CloverChat 6.51 (371)",
-  "version": 371,
-  "versionName": "6.51",
-  "apk": "https://github.com/acrft/cloverchat-android/releases/download/v371/CloverChat-v371.apk",
+  "tag_name": "v372",
+  "name": "CloverChat 6.52 (372)",
+  "version": 372,
+  "versionName": "6.52",
+  "apk": "https://github.com/acrft/cloverchat-android/releases/download/v372/CloverChat-v372.apk",
   "size": 3588333,
-  "md5": "9cbbdc85482fad608d6724a16c35cdcb",
-  "body": "6.51 (371): إصلاح وقوع التطبيق في شاشة جهات الاتصال. لو فتحت جهات الاتصال وانت مش مسجّل دخول، التطبيق كان بيقع بدل ما يوديك لصفحة الدخول. اتصلّح، والشاشة بقت تفتح عادي."
+  "md5": "4555633a59f808085c107284d0fc08ab",
+  "body": "6.52 (372): إصلاح وقوع التطبيق في شاشة الملف الشخصي. لو فتحت الملف الشخصي وانت مش مسجّل دخول كان التطبيق بيقع، دلوقتي بيفتح عادي. وكمان كان فيه سطر في الإعدادات بيتقطع — اتأكدت إنه بيظهر كامل لما تنزل لآخر الشاشة، فمفيش تغيير فيه."
 }
